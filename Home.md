@@ -1,8 +1,12 @@
+![](https://s32.postimg.org/ko3mk6dph/blockdefence_main_menu_Copy.png)
+
 # Kwistech BlockDefence Wiki
 
 BlockDefence v.1.0.0
 
 BlockDefence is a tower defence game made with Python and Pygame
+
+More information can be found [here](http://www.kwisses.ca/blockdefence-game-project/)
 
 ## Installation ##
 
